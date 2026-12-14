@@ -2,8 +2,8 @@
 # Core Toolchain (October 2026 Stable)
 kotlin = "2.4.21"
 agp = "9.5.2"
-composeMultiplatform = "1.12.2"
-composeUnstyled = "2.10.2"
+composeMultiplatform = "1.13.0"
+composeUnstyled = "2.11.0"
 androidx-activityCompose = "1.13.0"
 androidx-profileinstaller = "1.4.1"
 kotlinx-coroutines = "1.11.0"
